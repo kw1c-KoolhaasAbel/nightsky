@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@media (max-width: 600px) {
+    header {
+        z-index: 1;
+        i {
+            font-size: 20px;
+            color: black;
+        }
+        nav {
+            background-color: purple;
+            #MenuItems {
+                list-style: none;
+                color: #FFF;
+                font-family: Larken;
+                font-size: 32px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 40px; 
+            }
+        }
+    }
+
+}
