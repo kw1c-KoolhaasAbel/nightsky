@@ -1,0 +1,107 @@
+@media (max-width: 600px) 
+{
+     
+   #GuestDate {
+       width: 92vw;
+       background-image: url("../img/Background/BackgroundTop.jpg");
+       background-position: center;
+       background-size: cover; 
+       display: grid;
+       grid-template-columns: 1fr 1fr;
+       margin-left: 4vw;
+       border-radius: 5px;
+
+       h1 {
+           grid-column: 1 / span 2;
+           padding: 50px 0px 150px 0px;
+       }
+
+       .GuestForm {
+           select {
+               width: 40vw;
+               padding:  10px  5px 10px  5px;
+               display: block;
+               margin: 0 auto;
+
+           }
+           label {
+               padding: 0 0 0 10px;
+               color: #FFF;
+           }
+       }
+       
+       #GuestSubmit {
+           grid-column: 1 / span 2;
+           text-align: center;
+           
+           button {
+               margin-top: 10px;
+               padding: 20px 0px 20px 0px;
+               width: 95%;
+               border-radius: 2px;
+               background: var(--Sunset, #B86565);
+               border: none;
+               
+           }
+           p {
+               color: #FFF;
+               font-weight: 700;
+               font-size: 12px;
+               line-height: 12px;
+               padding: 25px;
+           }
+           
+       }
+   }
+   #Welkome {
+            width: 92vw;
+            margin-left: 4vw;
+            h2 {
+                padding: 30px 0 10px 0;
+            }
+            p:first-child {
+                color: purple;
+            }
+                #WelcomeLinks {
+                    display: flex;
+                    align-items: center;
+                p {
+                    border-bottom: #B86565 2px solid;
+                    color: #B86565;
+                    margin:0 10vw 0 10px;
+                }
+                
+                }
+            #WelcomeImgGallery {
+                position: relative;
+                width: 100%;
+                max-width: 328px;
+                height: 145px;
+                margin: 27px auto 0;
+                img {
+                    position: relative;
+
+                    max-width: 328px;
+                    height: 145px;
+                    margin: 27px auto 0;
+                }
+                #ImgGallary1 {
+                    height: 31.4vw;
+                }
+                #imgGallary2 {
+                    height: 24vw;
+                    top: 10vw;
+                }
+                #ImgGallary3 {
+                    height: 24vw;
+                    top: 3vw;
+                }
+                #ImgGallary {
+                    height: 31.4vw;
+                }
+                #ImgGallary5, #ImgGallary6 {
+                    display: none;
+                }
+            }
+   }
+}

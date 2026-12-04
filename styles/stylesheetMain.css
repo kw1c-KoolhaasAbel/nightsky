@@ -2,7 +2,35 @@
     margin: 0;
     padding: 0;
 }
-
+html {
+    background:#FFF8F1;
+}
+h1 {
+    color: #FFF;
+    text-align: center;
+    font-family: Larken;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 50px; 
+}
+p, label, select {
+    color: #34354F;
+    font-family: "Greycliff CF";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 29px;
+}
+button {
+    color: #FFF;
+    font-family: Larken;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 13px;
+    letter-spacing: 0.6px;
+}
 
 @media (max-width: 600px) {
     header {
@@ -22,58 +50,6 @@
                 font-weight: 400;
                 line-height: 40px; 
             }
-        }
-    }
-
-    
-    main {
-        #GuestDate {
-            width: 92vw;
-            background-image: url("../img/background/BackgroundTop.jpg");
-            background-position: center;
-            background-size: cover; 
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            margin-left: 4vw;
-            
-            border-radius: 5px;
-            h1 {
-                grid-column: 1 / span 2;
-                padding: 50px 0px 150px 0px;
-                color: #FFF;
-                text-align: center;
-                font-family: Larken;
-                font-size: 50px;
-                font-style: normal;
-                font-weight: 400;
-                line-height: 50px;
-            }
-            .GuestForm {
-                align-items: center;
-                text-align: center;
-                input[type="text"] {
-                    width: 40vw;
-                    margin: auto;
-                    padding:  10px  5px 10px  5px;
-                }
-            }
-            #GuestSubmit {
-                grid-column: 1 / span 2;
-                text-align: center;
-
-                button {
-                    margin-top: 10px;
-                    padding: 10px 0px 10px 0px;
-                    font-size: 16px;
-                    width: 95%;
-                    border-radius: 2px;
-                    background: var(--Sunset, #B86565);
-                    border: none;
-                }
-                
-            }
-
-
         }
     }
 
