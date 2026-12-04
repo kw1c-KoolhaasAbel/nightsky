@@ -11,7 +11,7 @@
 <body>
     <header x-data="{ open: false }">
         <i class="fa fa-bars" @click="open = ! open"></i>
-        <img id="TopLogo">
+        <img src="" id="TopLogo">
         <button id="ButtonBook">Book now</button>
         <nav x-show="open" x-transition>
             <ul id="MenuItems">
@@ -25,10 +25,31 @@
         </nav>
     </header>
     <main>
-
+        <section id="GuestDate">
+            <h1>Where the sky opens up and so can you.</h1>
+            <div class="GuestForm">
+                <label for="fname">Date</label>
+                <br>
+                <input type="text" id="fname" name="fname">
+            </div>
+            <div class="GuestForm">
+                <label for="fname">Guests</label>
+                <br>
+                <input type="text" id="fname" name="fname">
+            </div>
+            <div id="GuestSubmit">
+                <button id="ButtonBook">Book now</button>
+                <p>San Luis Obispo, California
+                <br>
+                35.336°N 120.732°W</p>
+            </div>
+        </section>
+        <section id="GuestLocation">
+            <h2>Welcome to Nightsky</h2>
+            <p>Nightsky is a place to unplug, recharge, and reconnect with what matters. Here in San Luis Obispo, adventure is everywhere, calling you to explore, play, and unwind. Whether finding your path one trail at a time or watching the stars take over the night sky, each moment brings you back to what’s real — connecting you to yourself, to others, and to the world around you.</p>
+        </section>
     </main>
     <footer>
-
     </footer>
 </body>
 </html>
