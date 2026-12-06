@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +10,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <title>NIGHTSKY</title>
 </head>
+
 <body>
     <header x-data="{ open: false }">
         <i class="fa fa-bars" @click="open = ! open"></i>
@@ -45,35 +47,101 @@
             <div id="GuestSubmit">
                 <button id="ButtonBook">Book now</button>
                 <p>San Luis Obispo, California
-                <br>
-                35.336°N 120.732°W</p>
+                    <br>
+                    35.336°N 120.732°W
+                </p>
             </div>
         </section>
         <section id="Welkome">
             <h2>Welcome to Nightsky</h2>
-            <p>Nightsky is a place to unplug, recharge, and reconnect with what matters. Here in San Luis Obispo, adventure is everywhere, calling you to explore, play, and unwind. Whether finding your path one trail at a time or watching the stars take over the night sky, each moment brings you back to what’s real — connecting you to yourself, to others, and to the world around you.</p>
+            <p>Nightsky is a place to unplug, recharge, and reconnect with what matters. Here in San Luis Obispo,
+                adventure is everywhere, calling you to explore, play, and unwind. Whether finding your path one trail
+                at a time or watching the stars take over the night sky, each moment brings you back to what’s real —
+                connecting you to yourself, to others, and to the world around you.</p>
             <div id="WelcomeLinks">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
-                    <path d="M12.9635 12.0885L12.5839 12.4658C12.5839 12.4658 11.6818 13.3629 9.21925 10.9143C6.75677 8.46584 7.65892 7.56881 7.65892 7.56881L7.89792 7.33115C8.48675 6.7457 8.54225 5.80576 8.0285 5.11956L6.97772 3.7159C6.3419 2.8666 5.1133 2.75441 4.38454 3.47902L3.07654 4.7796C2.71519 5.1389 2.47304 5.60466 2.50241 6.12134C2.57753 7.44318 3.17559 10.2872 6.5128 13.6055C10.0517 17.1243 13.3723 17.2642 14.7303 17.1376C15.1597 17.0976 15.5332 16.8788 15.8343 16.5795L17.0181 15.4025C17.8172 14.6079 17.5918 13.2457 16.5694 12.69L14.9773 11.8245C14.306 11.4596 13.4882 11.5667 12.9635 12.0885Z" fill="#B86565"/>
+                    <path
+                        d="M12.9635 12.0885L12.5839 12.4658C12.5839 12.4658 11.6818 13.3629 9.21925 10.9143C6.75677 8.46584 7.65892 7.56881 7.65892 7.56881L7.89792 7.33115C8.48675 6.7457 8.54225 5.80576 8.0285 5.11956L6.97772 3.7159C6.3419 2.8666 5.1133 2.75441 4.38454 3.47902L3.07654 4.7796C2.71519 5.1389 2.47304 5.60466 2.50241 6.12134C2.57753 7.44318 3.17559 10.2872 6.5128 13.6055C10.0517 17.1243 13.3723 17.2642 14.7303 17.1376C15.1597 17.0976 15.5332 16.8788 15.8343 16.5795L17.0181 15.4025C17.8172 14.6079 17.5918 13.2457 16.5694 12.69L14.9773 11.8245C14.306 11.4596 13.4882 11.5667 12.9635 12.0885Z"
+                        fill="#B86565" />
                 </svg>
                 <p>Call Us</p>
                 <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15" fill="none">
-                    <path d="M1.07422 6.42857C1.07422 2.87817 3.95239 0 7.50279 0C11.0532 0 13.9314 2.87817 13.9314 6.42857C13.9314 8.5149 12.7328 10.4249 11.4838 11.8608C10.2224 13.3111 8.83315 14.3651 8.30028 14.7476C8.06041 14.9197 7.78069 15 7.50279 15C7.22489 15 6.94517 14.9197 6.7053 14.7476C6.17243 14.3651 4.78317 13.3111 3.5218 11.8608C2.27287 10.4249 1.07422 8.5149 1.07422 6.42857ZM7.50279 8.03571C8.68626 8.03571 9.64565 7.07632 9.64565 5.89286C9.64565 4.70939 8.68626 3.75 7.50279 3.75C6.31932 3.75 5.35993 4.70939 5.35993 5.89286C5.35993 7.07632 6.31932 8.03571 7.50279 8.03571Z" fill-rule="evenodd" clip-rule="evenodd" fill="#B86565"/>
+                    <path
+                        d="M1.07422 6.42857C1.07422 2.87817 3.95239 0 7.50279 0C11.0532 0 13.9314 2.87817 13.9314 6.42857C13.9314 8.5149 12.7328 10.4249 11.4838 11.8608C10.2224 13.3111 8.83315 14.3651 8.30028 14.7476C8.06041 14.9197 7.78069 15 7.50279 15C7.22489 15 6.94517 14.9197 6.7053 14.7476C6.17243 14.3651 4.78317 13.3111 3.5218 11.8608C2.27287 10.4249 1.07422 8.5149 1.07422 6.42857ZM7.50279 8.03571C8.68626 8.03571 9.64565 7.07632 9.64565 5.89286C9.64565 4.70939 8.68626 3.75 7.50279 3.75C6.31932 3.75 5.35993 4.70939 5.35993 5.89286C5.35993 7.07632 6.31932 8.03571 7.50279 8.03571Z"
+                        fill-rule="evenodd" clip-rule="evenodd" fill="#B86565" />
                 </svg>
                 <p>San Luca</p>
             </div>
             <div id="WelcomeImgGallery">
-                <img src="img/ImgGallary/ImgGallary1.png" alt="" id="ImgGallary1"/>
-                <img src="img/ImgGallary/ImgGallary2.png" alt="" id="ImgGallary2"/>
-                <img src="img/ImgGallary/ImgGallary3.png" alt="" id="ImgGallary3"/>
-                <img src="img/ImgGallary/ImgGallary4.png" alt="" id="ImgGallary4"/>
-                <img src="img/ImgGallary/ImgGallary5.png" alt="" id="ImgGallary5"/>
-                <img src="img/ImgGallary/ImgGallary6.png" alt="" id="ImgGallary6"/>
+                <img src="img/ImgGallary/ImgGallary1.png" alt="Gallery image 1" id="ImgGallary1">
+                <img src="img/ImgGallary/ImgGallary2.png" alt="Gallery image 2" id="ImgGallary2">
+                <img src="img/ImgGallary/ImgGallary3.png" alt="Gallery image 3" id="ImgGallary3">
+                <img src="img/ImgGallary/ImgGallary4.png" alt="Gallery image 4" id="ImgGallary4">
+                <img src="img/ImgGallary/ImgGallary5.png" alt="Gallery image 5" id="ImgGallary5">
+                <img src="img/ImgGallary/ImgGallary6.png" alt="Gallery image 6" id="ImgGallary6">
             </div>
         </section>
+        <section id="Accomodation">
+            <div id="AccomodationHeader">
+                <h2>Accomodation</h2>
+                <button>View All</button>
+            </div>
+            <div id="AccomadationCarousel" x-data="{
+        active: 0,
+        slides: [
+            {
+                image: 'img/AccommodationGallery/AccommodationGallery1.jpg',
+                title: 'Desert room 1',
+                description: 'Connecting you to yourself, to others, and to the world around you.',
+                link: 'accommodation.html'
+            },
+            {
+                image: 'img/AccommodationGallery/AccommodationGallery2.jpg',
+                title: 'Desert room 2',
+                description: 'Connecting you to yourself, to others, and to the world around you.',
+                link: 'accommodation.html'
+            }
+        ],
 
+        next() {
+            this.active = (this.active + 1) % this.slides.length;
+        },
+
+        prev() {
+            this.active = (this.active - 1 + this.slides.length) % this.slides.length;
+        }
+        }">
+
+                <div id="CarouselWrapper">
+                    <div id="CarouselImage">
+                        <img :src="slides[active].image" :alt="slides[active].title" :key="active">
+                    </div>
+                </div>
+
+                <div class="CarouselContent">
+                    <h2 x-text="slides[active].title"></h2>
+
+                    <p x-text="slides[active].description"></p>
+
+                    <a id="Carousellink" :href="slides[active].link">
+                        View room
+                    </a>
+                </div>
+
+                <div id="Carouselbutton">
+                    <button type="button" class="carousel-button prev" @click="prev()" aria-label="Previous slide">
+                        &#10094;
+                    </button>
+
+                    <button type="button" class="carousel-button next" @click="next()" aria-label="Next slide">
+                        &#10095;
+                    </button>
+                </div>
+            </div>
+        </section>
     </main>
     <footer>
     </footer>
 </body>
+
 </html>
