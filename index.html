@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="Styles/StylesheetMain.css">
-    <link rel="stylesheet" href="Styles/Stylesheet.css">
+    <link rel="stylesheet" href="Styles/StylesheetMobile.css">
+    <link rel="stylesheet" href="Styles/StylesheetDesktop.css">
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <title>NIGHTSKY</title>
@@ -32,20 +33,20 @@
             <h1>Where the sky opens up and so can you.</h1>
             <div class="GuestForm">
                 <label for="fname">Date</label>
-                <br>
                 <select name="date">
                     <option value="" disabled selected>Select date</option>
                 </select>
             </div>
             <div class="GuestForm">
                 <label for="fname">Guests</label>
-                <br>
                 <select name="date">
                     <option value="" disabled selected>Select date</option>
                 </select>
             </div>
             <div id="GuestSubmit">
                 <button id="ButtonBook">Book now</button>
+            </div>
+            <div id="GuestLocation">
                 <p>San Luis Obispo, California
                     <br>
                     35.336°N 120.732°W
@@ -93,13 +94,19 @@
                 image: 'img/AccommodationGallery/AccommodationGallery1.jpg',
                 title: 'Desert room 1',
                 description: 'Connecting you to yourself, to others, and to the world around you.',
-                link: 'accommodation.html'
+                link: ''
             },
             {
                 image: 'img/AccommodationGallery/AccommodationGallery2.jpg',
                 title: 'Desert room 2',
                 description: 'Connecting you to yourself, to others, and to the world around you.',
-                link: 'accommodation.html'
+                link: ''
+            },
+            {
+                image: 'img/AccommodationGallery/AccommodationGallery3.jpg',
+                title: 'Desert room 3',
+                description: 'Connecting you to yourself, to others, and to the world around you.',
+                link: ''
             }
         ],
 
@@ -123,25 +130,26 @@
 
                     <p x-text="slides[active].description"></p>
 
-                    <a id="Carousellink" :href="slides[active].link">
+                    <p id="CarouselLink" :href="slides[active].link">
                         View room
-                    </a>
+                    </p>
                 </div>
 
-                <div id="Carouselbutton">
-                    <button type="button" class="carousel-button prev" @click="prev()" aria-label="Previous slide">
-                        &#10094;
+                <div id="CarouselButton">
+                    <button type="button" @click=prev() aria-label="Previous slide">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="7" viewBox="0 0 15 7" fill="none">
+                            <path d="M3.70703 6.35352L0.707031 3.35352L3.70703 0.353516M0.707031 3.35352H14.707"
+                                stroke="black" />
+                        </svg>
                     </button>
-
-                    <button type="button" class="carousel-button next" @click="next()" aria-label="Next slide">
-                        &#10095;
+                    <button type="button" @click="next()" aria-label="Next slide">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="7" viewBox="0 0 15 7" fill="none">
+                            <path d="M11 6.35352L14 3.35352L11 0.353516M14 3.35352H0" stroke="black" />
+                        </svg>
                     </button>
                 </div>
             </div>
         </section>
     </main>
-    <footer>
-    </footer>
 </body>
-
 </html>
