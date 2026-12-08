@@ -1,3 +1,9 @@
+/* 
+Abel Koolhaas
+29/11/26
+Menu
+Text styling
+*/
 * {
     margin: 0;
     padding: 0;
@@ -37,6 +43,7 @@ button {
     letter-spacing: 0.6px;
 }
 
+
 #MenuFull {
     position: fixed;
     top: 0;
@@ -45,7 +52,9 @@ button {
     height: 100vh;
     background-color: #34354F;
     z-index: 1;
-
+    #MenuItems {
+        margin: 20px;
+    }
 }
 
 @media (max-width: 600px) {
@@ -68,7 +77,6 @@ button {
         }
 
         nav {
-            background-color: purple;
 
             #MenuItems {
                 list-style: none;

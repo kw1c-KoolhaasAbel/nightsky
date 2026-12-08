@@ -1,3 +1,8 @@
+<!-- 
+Abel Koolhaas
+29/11/26
+
+-->
 <!DOCTYPE html>
 <html lang="en">
 
@@ -15,7 +20,7 @@
 <body>
     <header x-data="{ open: false,isMobile: window.innerWidth < 600}"
         @resize.window="isMobile = window.innerWidth < 600">
-        
+        <!--Menu Icon-->
         <svg xmlns="http://www.w3.org/2000/svg" width="58" height="21" viewBox="0 0 58 21" fill="none"
             @click="open = ! open" id="MenuIcon">
             <rect width="58" height="1" fill="#34354F" />
@@ -24,6 +29,7 @@
             
         </svg>
         <span x-show="!isMobile">Menu</span>
+        <!--Logo-->
         <svg xmlns="http://www.w3.org/2000/svg" width="178" height="22" viewBox="0 0 178 22" fill="none" id="MenuLogo">
             <path
                 d="M44.416 21.0924L35.3341 4.74661V20.9729C35.3341 21.2408 35.1857 21.3892 34.9178 21.3892H32.9843C32.7163 21.3892 32.5391 21.2408 32.5391 20.9729V0.966256C32.5391 0.698292 32.7163 0.549881 32.9843 0.549881H35.4248C35.6639 0.549881 35.8412 0.640576 35.9608 0.846702L45.0715 17.2502V0.966256C45.0715 0.698292 45.2488 0.549881 45.5168 0.549881H47.4502C47.7182 0.549881 47.8666 0.698292 47.8666 0.966256V20.9729C47.8666 21.2408 47.7182 21.3892 47.4502 21.3892H44.9479C44.7087 21.3892 44.5315 21.2985 44.4119 21.0924H44.416Z"
@@ -74,6 +80,7 @@
         <button id="ButtonBook">Book now</button>
         <nav x-show="open" x-transition id="MenuFull">
             <ul id="MenuItems">
+                <!--close Tag-->
                 <li>
                     <svg xmlns="http://www.w3.org/2000/svg" width="43" height="42" viewBox="0 0 43 42" fill="none">
                         <rect y="41.0122" width="58" height="1" transform="rotate(-45 0 41.0122)" fill="white" />
