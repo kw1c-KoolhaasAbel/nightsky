@@ -2,9 +2,11 @@
     margin: 0;
     padding: 0;
 }
+
 html {
-    background:#FFF8F1;
+    background: #FFF8F1;
 }
+
 h1 {
     color: #FFF;
     text-align: center;
@@ -12,15 +14,19 @@ h1 {
     font-size: 50px;
     font-style: normal;
     font-weight: 400;
-    line-height: 50px; 
+    line-height: 50px;
 }
-p, label, select {
+
+p,
+label,
+select {
     font-family: "Greycliff CF";
     font-size: 18px;
     font-style: normal;
     font-weight: 400;
     line-height: 29px;
 }
+
 button {
     color: #FFF;
     font-family: Larken;
@@ -31,15 +37,39 @@ button {
     letter-spacing: 0.6px;
 }
 
+#MenuFull {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 35%;
+    height: 100vh;
+    background-color: #34354F;
+    z-index: 1;
+
+}
+
 @media (max-width: 600px) {
+    #MenuFull {
+        width: 100%;
+     }
     header {
-        z-index: 1;
-        i {
-            font-size: 20px;
-            color: black;
+        display: flex;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+
+        #MenuIcon {
+            margin: 20px 4vw 20px 0;
+            width: 15vw;
         }
+
+        #MenuLogo {
+            margin: 20px 0 20px 0;
+            width: 40vw;
+        }
+
         nav {
             background-color: purple;
+
             #MenuItems {
                 list-style: none;
                 color: #FFF;
@@ -47,9 +77,58 @@ button {
                 font-size: 32px;
                 font-style: normal;
                 font-weight: 400;
-                line-height: 40px; 
+                line-height: 40px;
+                width: 100vw;
             }
+        }
+
+        button {
+            background-color: transparent;
+            color: #34354F;
+            margin: 0 0 0 5px;
+            padding: 10px 10px 10px 20px;
+            height: 50px;
+            align-self: center;
         }
     }
 
 }
+
+@media (min-width: 600px) {
+    header {
+        padding: 20px 4vw 20px 4vw;
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    #MenuLogo {
+        align-self: center;
+        width: 75%;
+    }
+
+
+    nav {
+        background-color: purple;
+
+        #MenuItems {
+            list-style: none;
+            color: #FFF;
+            font-family: Larken;
+            font-size: 32px;
+            font-weight: 400;
+            line-height: 40px;
+        }
+    }
+
+    button {
+        background-color: transparent;
+        color: #34354F;
+    
+        padding: 10px 10px 10px 20px;
+        height: 50px;
+        align-self: center;
+    }
+}
+

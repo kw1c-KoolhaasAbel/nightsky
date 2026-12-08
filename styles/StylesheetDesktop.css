@@ -15,7 +15,7 @@
 
         h1 {
             width: 62vw;
-            padding: 50px 15vw 150px 15vw;
+            padding:  15vw 150px 15vw;
             font-size: 90px;
             line-height: 80px;
         }
@@ -27,7 +27,7 @@
             gap: 10px;
 
             label {
-                margin: 0 5vw 0 5vw;
+                margin: 0 1vw 0 1vw;
                 padding-left: 10px;
                 color: #FFF;
             }
@@ -169,8 +169,8 @@
         #AccomodationHeader {
             display: flex;
             flex-direction: row;
-            justify-content: space-around;
-            padding: 30px 0 10px 4vw;
+            justify-content: space-between;
+            padding: 30px 4vw 10px 4vw;
         }
 
         h2 {
